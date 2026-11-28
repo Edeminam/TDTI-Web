@@ -4182,6 +4182,12 @@ a.detail-value:hover { color: var(--accent-cyan); }
   color: #2fd18a;
 }
 
+.scholar-open-badge.is-done {
+  background: rgba(255, 255, 255, 0.12);
+  border-color: rgba(255, 255, 255, 0.35);
+  color: #ffffff;
+}
+
 /* Closed registration: muted, non-interactive */
 
 .scholar-apply-btn.is-closed,
