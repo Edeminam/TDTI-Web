@@ -406,6 +406,18 @@ if (heroMapWrapper) {
    ============================================================ */
 
 const webinarData = {
+  'digital-footprint': {
+    youtubeId: 'n_-ho_b4OD8',
+    title: 'YOUR DIGITAL FOOTPRINT: What Does the Internet Know About You?',
+    category: 'Digital Privacy',
+    duration: 'YouTube Full Webinar',
+    speaker: 'TechRise DTI',
+    role: 'Webinar Series & Mentorship',
+    avatar: 'img/techrise-icon-logo.png',
+    poster: 'img/thumb_digital_footprint.webp',
+    description: 'Webinar 8.0 — a practical look at the trail you leave online: what websites, apps, and search engines collect about you, how that data is used, and simple steps to take back control of your privacy and online reputation.',
+    resource: 'TechRise Digital Privacy Checklist'
+  },
   'think-before-click': {
     youtubeId: 'OkuvDhTzdCg',
     title: 'THINK BEFORE YOU CLICK: Online Safety and Security Tips',
